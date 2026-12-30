@@ -1,0 +1,31 @@
+{
+  "Performa & Bug": [
+    "lemot", "lelet", "lambat", "lag", "ngelag", "bug", "ngebug", "error",
+    "eror", "crash", "force close", "macet", "berat", "blank", "loading lama",
+    "keluar sendiri", "panas", "boros"
+  ],
+  "Login & Akun": [
+    "login", "otp", "verifikasi", "daftar", "akun", "password", "terkunci",
+    "blokir", "banned", "gagal login", "gagal masuk", "kode"
+  ],
+  "Iklan & Biaya": [
+    "iklan", "spam", "mahal", "bayar", "pelit", "saldo", "potong", "nyedot",
+    "berbayar", "iklan banyak"
+  ],
+  "Keamanan & Penipuan": [
+    "scam", "tipu", "penipu", "penipuan", "nipu", "bohong", "palsu", "fake",
+    "hack", "phising", "curang"
+  ],
+  "Koneksi & Server": [
+    "server", "offline", "disconnect", "timeout", "koneksi", "muter terus",
+    "jaringan", "sinyal"
+  ],
+  "Layanan Pelanggan (CS)": [
+    "cs", "admin", "customer service", "respon lama", "slow respon", "bot",
+    "tidak dibalas", "tidak ada respon", "sulit dihubungi", "bantuan"
+  ],
+  "Update & Fitur": [
+    "update", "versi baru", "malah jelek", "fitur hilang", "ribet",
+    "tampilan baru", "aneh", "bingung", "ganti tampilan"
+  ]
+}
